@@ -175,4 +175,6 @@ npm run preview
 </div>
 
 Learning Git step by step 🚀
+HEAD
 Learning Git step by step 🚀🚀
+Learning Git step by step 💙
